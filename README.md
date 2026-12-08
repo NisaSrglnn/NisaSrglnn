@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Nisa 👋
 
-<!--
-**NisaSrglnn/NisaSrglnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering student at **Bursa Uludağ University**, focused on lightweight design and manufacturing.
 
-Here are some ideas to get you started:
+### 🏎️ What I do
+- **Formula Student – Uludağ Racing:** Chassis & Brake Department. Responsible for the pedal box, brake and throttle pedals from CAD to production
+- **Topology optimization** of a brake pedal in Altair Inspire for SLM-printed AlSi10Mg (TÜBİTAK 2209-A project, team member)
+- **FORVIA Faurecia – R&D Intern (8 months):** Interior Systems (IP/CC), plastic part design, DFM, injection molding, Teamcenter
+- **TOSFED D-licensed race marshal** at karting and rally events
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools
+SolidWorks · Altair Inspire · HyperMesh/OptiStruct · Teamcenter ·
+
+### 🌍 Languages
+Turkish (native) · English (professional) · German (beginner)
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/nisasarioglan90)
